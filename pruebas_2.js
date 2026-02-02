@@ -4,5 +4,3 @@ alksjdlkas
 aslkjdlkad
 aslkjdlkada
 aslkjdlkadlkajlkds
-ksajdkljaslk
-aslkjd
